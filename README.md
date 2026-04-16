@@ -1,44 +1,38 @@
 # Hi, I'm Gleixy
 
-[![Website](https://img.shields.io/badge/Website-glxy.at-0f172a?style=flat-square)](https://glxy.at)
-![Location](https://img.shields.io/badge/Vienna-Austria-334155?style=flat-square)
-![Work](https://img.shields.io/badge/Public--facing%20work-Backed%20by%20private%20repos-475569?style=flat-square)
+Independent developer building and operating real-time web products, browser-based systems, and document automation tooling.
 
-I design and ship real-time web products, browser-based systems, and document automation tooling.
+[Website](https://glxy.at) · Vienna, Austria · Most production work lives in private repositories
 
-Based in Vienna, I work across product architecture, frontend and backend engineering, real-time infrastructure, deployment, and internal tooling.
+I work across product architecture, frontend and backend engineering, real-time infrastructure, deployment, and internal tooling.
 
-## Current Focus
+## Focus Areas
 
-- Building and evolving browser-based product systems with real-time features
-- Designing multiplayer infrastructure, lobbies, sessions, and platform mechanics
-- Developing PDF automation workflows and structured document pipelines
-- Improving developer tooling, workflow automation, and production delivery systems
+- Real-time product systems, multiplayer infrastructure, and platform mechanics
+- Browser-native tools, custom UI systems, and interactive application surfaces
+- PDF automation, form workflows, and structured document pipelines
+- Developer tooling, workflow automation, and production delivery
 
-## Flagship Project
+## Flagship Platform
 
 ### [glxy.at](https://glxy.at)
 
-`glxy.at` is my main public platform: a continuously evolving web product that brings together browser games, multiplayer infrastructure, utility tooling, AI-assisted features, and a custom web OS experience.
+My main public platform, combining browser games, multiplayer infrastructure, utility tooling, AI-assisted features, and a custom web OS experience.
 
-Key themes:
+Highlights:
 
-- Real-time product systems, multiplayer sessions, tournaments, and leaderboards
-- Browser-native tools and interactive application surfaces
-- Custom UI architecture and platform-level product design
+- Browser-based gaming and multiplayer product surfaces
+- Lobbies, sessions, tournaments, and leaderboard systems
+- Utility tools and platform-level application workflows
 - Continuous iteration across gaming, automation, and developer tooling
 
-## Selected Work
+## Representative Work
 
-- PDF tooling for form workflows, document extraction, and structured data processing
-- Full-stack dashboard and CRM systems built on modern cloud infrastructure
+- PDF tooling for document extraction, AcroForm handling, and structured data workflows
+- Full-stack dashboard and CRM systems on modern cloud infrastructure
 - Financial document pipelines for PDF-to-JSON and JSON-to-PDF transformation
 - Internal tools, security-oriented utilities, and workflow automation
 
-## Tech Stack
+## Core Stack
 
 TypeScript, Python, Next.js, React, PostgreSQL, Prisma, Socket.IO, Docker, Supabase, Cloudflare, GitHub Actions, Hetzner, and Caddy
-
-## Notes
-
-Most of my production work lives in private repositories. This profile focuses on the public-facing systems, products, and technical direction behind that work.
